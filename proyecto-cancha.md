@@ -11,7 +11,7 @@ Lo que vamos hacer es rediseñar la cancha y volverla sintética para eso necesi
 
 3.Lo tercero que vamos es rediseñar las entradas mayas,hierro, la entrada va hacer ancha para que entren los alumnos a jugar o a competir.
 
-4.lo cuarto es las mayas a lo largo para tener tribunas en barranco de la institución para darle mejor uso y mejorar la maya a lo largo y ancho y poner otra en el techo para que los balones no se pierdan 
+4.lo cuarto es las mayas a lo largo para tener tribunas en el barranco de la institución para darle mejor uso y mejorar la maya a lo largo y ancho y poner otra en el techo para que los balones no se pierdan 
 
 5.lo quinto es diseñar como queremos la cancha para lograr este proyecto necesitamos 10 trabajadores y u tiempo aproximado de 1 mes, 
 
