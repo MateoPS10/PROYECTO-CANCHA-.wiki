@@ -1,1 +1,6 @@
-Colocar un logo
+![aadf259fb80a791916e15314ad3ad817--soccer-ball-football](https://user-images.githubusercontent.com/104376421/170365798-560c8ba3-ba0d-4639-bc78-2953ffccf83c.jpg)
+LOGO
+
+CARLOS SNEYDER BALLESTAEROS RUIZ
+JOHN STIVEN BETANCUR VELEZ
+MATEO PIEDRAHITA SALDARRIAGA
